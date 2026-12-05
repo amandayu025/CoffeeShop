@@ -1,9 +1,9 @@
 {
   "$GMScript":"v1",
-  "%Name":"foods_mix",
+  "%Name":"mix",
   "isCompatibility":false,
   "isDnD":false,
-  "name":"foods_mix",
+  "name":"mix",
   "parent":{
     "name":"Scripts",
     "path":"folders/Scripts.yy",
