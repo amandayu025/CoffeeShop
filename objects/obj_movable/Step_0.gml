@@ -10,6 +10,6 @@ mix(obj_matcha, obj_milk, obj_matchalatte, global.matchalatte)
 mix(obj_matchalatte, obj_ice, obj_icedmatchalatte, global.icedmatchalatte);
 mix(obj_icedmatchalatte, obj_strawberry, obj_icedmatchastrawberry , global.icedmatchalattestrawberry)
 mix(obj_chocolate, obj_milk, obj_hotchocolate, global.hotchocolate)
-mix(obj_flour, obj_butter, obj_cookiedough, global.cookie)
-mix(obj_cookiedough, obj_chocolate, obj_chocolatecookiedough
-bake(obj_cookiedough, obj_cookies, global.cookie);
+mix(obj_flour, obj_butter, obj_cookiedough, global.cookiedough)
+mix(obj_cookiedough, obj_chocolate, obj_chocolatecookiedough, global.chocolatecookiedough);
+//bake(obj_cookiedough, obj_cookies, global.cookie);
