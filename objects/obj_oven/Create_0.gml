@@ -1,0 +1,1 @@
+resultado_assado = noone;
