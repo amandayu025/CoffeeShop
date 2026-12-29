@@ -8,3 +8,5 @@ global.icedmatchalattestrawberry = 0;
 global.hotchocolate = 0;
 global.cookiedough = 0;
 global.chocolatecookiedough = 0;
+global.strawberrycookiedough = 0;
+global.matchacookiedough = 0;
